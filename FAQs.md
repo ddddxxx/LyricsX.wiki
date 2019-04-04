@@ -4,7 +4,7 @@ A: 我们不生产歌词，我们只是歌词的搬运工。如果你发现歌�
 
 ### Q: GitHub 版本出现无法打开“LyricsX.app”，因为无法确认开发者的身份。
 
-A: 右键打开即可，详见 https://support.apple.com/kb/PH25088?locale=zh_CN 。
+A: 右键打开即可，详见 https://support.apple.com/kb/PH25088 。
 
 ### Q: 我希望增加新的歌词源。
 
