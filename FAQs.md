@@ -8,7 +8,12 @@ A: 右键打开即可，详见 https://support.apple.com/kb/PH25088?locale=zh_CN
 
 ### Q: 我希望增加新的歌词源。
 
-A: LyricsX 只接受带有时轴的歌词，且要求歌词源提供 API。如果你认为某个歌词源满足要求，请提交 issue。以下列举了部分不符合要求的歌词源：Genius。
+A: LyricsX 只接受带有时轴的歌词，且要求歌词源提供 API。如果你认为某个歌词源满足要求，请提交 issue。
+
+以下列举了部分不符合要求的歌词源：
+
+- Genius （不带时轴）
+- Musixmatch （收费）
 
 ### Q: 我希望支持别的播放器。
 
