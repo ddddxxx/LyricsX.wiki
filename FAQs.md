@@ -40,3 +40,4 @@ sdef: couldn't get sdef for Application.app (error -192)
 - 千千音乐
 - Deezer 4.3.4
 - Pine Player 1.13.40
+- foobar 2000 2.1.37
