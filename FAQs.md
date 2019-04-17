@@ -14,6 +14,7 @@ A: LyricsX 只接受带有时轴的歌词，且要求歌词源提供 API。如�
 
 - Genius （不带时轴）
 - Musixmatch （收费）
+- mojim.com （没有公共API，少有时轴）
 
 ### Q: 我希望支持别的播放器。
 
