@@ -18,7 +18,9 @@ A: LyricsX 只接受带有时轴的歌词，且要求歌词源提供 API。如�
 
 ### Q: 我希望支持别的播放器。
 
-A: LyricsX 通过 AppleScript 获取播放器信息，这需要播放器本身提供支持。你可以通过以下指令确认播放器是否支持 AppleScript：
+A: LyricsX 已支持从通知中心的"播放中"读取歌曲信息，请在前往"偏好设置" -> "实验室"，勾选"Use system wide now playing application"，并将首选音乐播放器设为"自动选择"。
+
+除此之外，LyricsX 还可以通过 AppleScript 获取播放器信息，这需要播放器本身提供支持。你可以通过以下指令确认播放器是否支持 AppleScript：
 
 ```
 $ sdef path/to/Application.app
