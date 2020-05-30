@@ -45,3 +45,4 @@ sdef: couldn't get sdef for Application.app (error -192)
 - Pine Player 1.13.40
 - foobar 2000 2.1.37
 - TIDAL 2.17.0
+- Amazon Music
